@@ -11,6 +11,6 @@ Terminale
   php hello.php Mario
 
 ##Output atteso
-php greet.php [defoult]  => Ciao, Mondo!
-php greet.php Mario    =>   Ciao, Mario!
+php greet.php [defoult]  => CIAO, Mondo!
+php greet.php Mario    =>   CIAO, Mario!
 php hello.php Mario    => Could not open input file: hello.php
